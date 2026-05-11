@@ -1,0 +1,11 @@
+# Path to your dataset folder (relative to where you run the script)
+path: ./dataset  
+
+# Since this is a very small dataset for a prototype, 
+# we will use the same images for both training and validation.
+train: images    
+val: images      
+
+# Number of classes and their names
+names:
+  0: staff_tag
